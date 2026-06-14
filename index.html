@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Web</title>
+        <style>
+            body {
+                margin: 0;
+                font-family: fantasy;
+            }
+
+            .topnav {
+                overflow: hidden;
+                background-color: black;
+            }
+
+            .topnav a {
+                float: left;
+                color: chartreuse;
+                text-align: center;
+                padding: 14px 16px;
+                font-size: 17px;
+            }
+
+            .topnav a:hover {
+                background-color: black;
+                color: chartreuse;
+            }
+
+            .topnav a.active {
+                background-color: black;
+                color: chartreuse;
+            }
+
+            .section {
+                padding: 40px;
+                text-align: center;
+            }
+
+            .section-dark {
+                background-color: black;
+                color: chartreuse;
+            }
+
+            .border {
+                padding: 10px;
+                background-color: black;
+                color: chartreuse;
+            }
+
+            .trans {
+                opacity: 0.6;
+            }
+
+
+            .pimg3 {
+                background-image: url("intouchphotography-basketball-6554285.jpg");
+                min-height: 300px;
+                background-attachment: fixed;
+                background-position: center;
+                background-size: cover;
+                
+            }
+
+            .ptext {
+                text-align: center;
+                padding-top: 100px;
+            }
+
+            .sport-cards {
+                padding: 40px;
+                background-color: black;
+                text-align: center;
+            }
+
+            .card-container {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+            }
+
+
+            .card {
+                background-color: white;
+                width: 250px;
+                padding: 15px;
+                margin: 15px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+                border-radius: 8px;
+            }
+
+
+            .card img {
+
+                width: 100%;
+
+                height: 150px;
+
+                border-radius: 5px;
+            }
+
+
+
+            .card h3 {
+                margin: 10px;
+            }
+
+
+            .footer {
+
+                background-color: black;
+
+                color: chartreuse;
+
+                text-align: center;
+
+                padding: 15px;
+            }
+
+
+            
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a class="active" href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact us</a>
+        </div>
+        <section>
+            <img class="myslides" src="alexas_fotos-bayern-munich-1349927.jpg" height="600px" width="100%">
+            <img class="myslides" src="luckylife11-player-2391708.jpg" height="600px" width="100%">
+            <img class="myslides" src="intouchphotography-basketball-6554285.jpg" height="600px" width="100%">
+        </section>
+        <script>
+            var myindex = 0;
+            carousel();
+            function carousel() {
+                var i;
+                var x = document.getElementsByClassName("myslides");
+                for (i = 0; i < x.length; i++) {
+                    x[i].style.display = "none";
+
+                }
+                myindex++;
+                if (myindex > x.length) {myindex = 1};
+                x[myindex - 1].style.display = "block";
+                setTimeout(carousel, 3000);
+            }
+        </script>
+        <section class="sport-cards">
+
+            <h2>Popular Sports</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="alexas_fotos-bayern-munich-1349927.jpg">
+                    <h2>soccer</h2>
+                    <p>Soccer is a 90-minute, 11-versus-11 team sport where players use their bodies—except hands and arms—to pass and kick a
+                    ball into the opponent's net to score goals.</p>
+                </div>
+
+                <div class="card">
+                    <img src="intouchphotography-basketball-6554285.jpg">
+                    <h2>Basketball</h2>
+                    <p>Basketball is a team sport where two teams of five players compete on a rectangular court to score points by shooting a ball through an elevated hoop, while simultaneously defending their own basket from the opposing side.Basketball is a team sport where two teams of five players compete on a rectangular court to score points by shooting a
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="luckylife11-player-2391708.jpg">
+                    <h2>Hockey</h2>
+                    <p>Hockey is a fast-paced team sport played on ice or turf where players use curved sticks to hit a puck or ball into the
+                    opponent's goal.</p>
+                </div>
+
+                
+            </div>
+        </section>
+        <section class="section section-dark">
+            <h2>Sports</h2>
+            <p>Sports are structured physical activities governed by rules, where individuals or teams compete against one another
+            using physical prowess or skill. They are pursued for recreation, exercise, and entertainment. Ultimately, sports build
+            character, promote health, and foster social connections.</p>
+        </section>
+        <div class="pimg3">
+            <div class="ptext">
+                <span class="border trans">
+                    Sports are structured physical activities governed by rules, where individuals or teams compete against one another
+                    using physical prowess or skill.
+                </span>
+                <br><br><br>
+            </div>
+        </div>
+        <center>Soccer</center>
+        <p >
+            <img src="alexas_fotos-bayern-munich-1349927.jpg"  style="width: 170px;height: 170px;margin-left:15px; float: right;">
+            Soccer is a 90-minute, 11-versus-11 team sport where players use their bodies—except hands and arms—to pass and kick a
+            ball into the opponent's net to score goals. It is the most popular sport in the world.
+        </p>
+        <center>Basketball</center>
+        <p>
+            <img src="intouchphotography-basketball-6554285.jpg"
+                style="width: 170px;height: 170px;margin-left:15px; float: right;">
+            Basketball is a team sport where two teams of five players compete on a rectangular court to score points by shooting a
+            ball into the opponent's net to score goals. It is one of the most popular sport in the world.
+        </p>
+        <center>Hockey</center>
+        <p>
+            <img src="luckylife11-player-2391708.jpg"
+                style="width: 170px;height: 170px;margin-left:15px; float: right;">
+            Hockey is a fast-paced team sport played on ice or turf where players use curved sticks to hit a puck or ball into the
+            opponent's goal.
+        
+            ball into the opponent's net to score goals. It is one of the most popular sport in the Canada.
+        </p>
+        <br><br><br>
+        <section class="section section-dark">
+            2026&copy; website created by Neo
+        </section>
+    </body>
+</html>
